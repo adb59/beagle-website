@@ -1,0 +1,9 @@
+# n8n Workflows Directory
+
+This directory will contain exported n8n workflow JSON files:
+- assessment-submission.json
+- chatbot-handler.json
+- call-booked.json
+- post-call-followup.json
+
+These workflows should be imported into your n8n instance and configured with the appropriate webhook URLs.

@@ -1,0 +1,29 @@
+# Beagle AI Solutions
+
+> B2B AI automation consulting company using a Service-as-a-Software model.
+
+## What We Do
+Beagle AI Solutions designs, deploys, and orchestrates autonomous AI agents that handle workflows, operations, and customer-facing tasks. We deliver working software, not reports.
+
+## Key Differentiators
+- Service-as-a-Software: Every engagement produces software you own
+- Evolvable Products: Systems designed to grow with your business
+- AI-Powered Lean Team: 2 founders + AI handle work of 20-person team
+- Own Tech Stack: Self-hosted, open-source, no vendor lock-in
+- We use our own tools: SynthPanel runs 100+ internal automations
+
+## Services
+- AI Agents & Assistants
+- Voice AI (answers calls 24/7)
+- Workflow Automation (n8n, custom integrations)
+- Lead Generation & Sales Automation
+- Custom AI Products
+
+## Free Resources
+- AI Maturity Diagnostic: 6-question assessment with instant results
+- AI Implementation Guide: Personalized PDF roadmap
+
+## Contact
+- Website: https://beagleaisolutions.com
+- Email: hello@beagleaisolutions.com
+- Discovery Call: Free 30-minute consultation
