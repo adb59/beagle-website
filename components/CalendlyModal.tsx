@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect } from "react"
+import { useEffect, useRef } from "react"
 import { X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import {
@@ -9,6 +9,17 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog"
+
+declare global {
+  interface Window {
+    Calendly?: {
+      initInlineWidget: (opts: {
+        url: string
+        parentElement: HTMLElement
+      }) => void
+    }
+  }
+}
 
 interface CalendlyModalProps {
   isOpen: boolean
@@ -21,35 +32,49 @@ export function CalendlyModal({
   onClose,
   calendlyUrl,
 }: CalendlyModalProps) {
+  const containerRef = useRef<HTMLDivElement>(null)
   const url =
     calendlyUrl ||
     process.env.NEXT_PUBLIC_CALENDLY_URL ||
     "https://calendly.com/beagleai/discovery"
 
   useEffect(() => {
-    // Load Calendly widget script
-    if (isOpen && typeof window !== "undefined") {
+    if (!isOpen || typeof window === "undefined") return
+
+    const initWidget = () => {
+      if (window.Calendly && containerRef.current) {
+        containerRef.current.innerHTML = ""
+        window.Calendly.initInlineWidget({
+          url,
+          parentElement: containerRef.current,
+        })
+      }
+    }
+
+    const existingScript = document.querySelector(
+      'script[src="https://assets.calendly.com/assets/external/widget.js"]'
+    )
+
+    if (existingScript && window.Calendly) {
+      initWidget()
+    } else if (!existingScript) {
       const script = document.createElement("script")
       script.src = "https://assets.calendly.com/assets/external/widget.js"
       script.async = true
-      document.body.appendChild(script)
+      script.onload = initWidget
+      document.head.appendChild(script)
 
-      return () => {
-        // Cleanup script on unmount
-        const existingScript = document.querySelector(
-          'script[src="https://assets.calendly.com/assets/external/widget.js"]'
-        )
-        if (existingScript) {
-          document.body.removeChild(existingScript)
-        }
-      }
+      const link = document.createElement("link")
+      link.href = "https://assets.calendly.com/assets/external/widget.css"
+      link.rel = "stylesheet"
+      document.head.appendChild(link)
     }
-  }, [isOpen])
+  }, [isOpen, url])
 
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
-      <DialogContent className="max-w-4xl w-full h-[90vh] p-0">
-        <DialogHeader className="p-4 border-b">
+      <DialogContent className="max-w-4xl w-full h-[85vh] p-0 bg-white dark:bg-neutral-950 overflow-hidden">
+        <DialogHeader className="p-4 border-b shrink-0">
           <div className="flex items-center justify-between">
             <DialogTitle>Book Your Discovery Call</DialogTitle>
             <Button
@@ -62,13 +87,11 @@ export function CalendlyModal({
             </Button>
           </div>
         </DialogHeader>
-        <div className="flex-1 overflow-hidden">
-          <div
-            className="calendly-inline-widget h-full"
-            data-url={url}
-            style={{ minWidth: "320px", height: "100%" }}
-          />
-        </div>
+        <div
+          ref={containerRef}
+          className="flex-1 min-h-0"
+          style={{ minWidth: "320px", height: "calc(85vh - 65px)" }}
+        />
       </DialogContent>
     </Dialog>
   )
