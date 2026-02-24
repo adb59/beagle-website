@@ -527,8 +527,8 @@ export const contactFields = [
   { name: "firstName", label: "First Name", type: "text", required: true },
   { name: "lastName", label: "Last Name", type: "text", required: true },
   { name: "email", label: "Work Email", type: "email", required: true },
-  { name: "company", label: "Company", type: "text", required: true },
-  { name: "role", label: "Your Role", type: "text", required: true },
+  { name: "company", label: "Company", type: "text", required: false },
+  { name: "role", label: "Your Role", type: "text", required: false },
   {
     name: "phone",
     label: "Phone (optional)",

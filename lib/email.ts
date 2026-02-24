@@ -1,6 +1,9 @@
 import { Resend } from "resend"
 
-const resend = new Resend(process.env.RESEND_API_KEY)
+function getResendClient() {
+  if (!process.env.RESEND_API_KEY) return null
+  return new Resend(process.env.RESEND_API_KEY)
+}
 
 export interface AssessmentEmailData {
   firstName: string
@@ -16,7 +19,8 @@ export async function sendAssessmentResultsEmail(
   data: AssessmentEmailData
 ): Promise<{ success: boolean; error?: string }> {
   try {
-    if (!process.env.RESEND_API_KEY) {
+    const resend = getResendClient()
+    if (!resend) {
       console.warn("RESEND_API_KEY not configured")
       return { success: false, error: "Email service not configured" }
     }
@@ -106,7 +110,8 @@ export async function sendDiscoveryCallPrepEmail(
   callDate: string
 ): Promise<{ success: boolean; error?: string }> {
   try {
-    if (!process.env.RESEND_API_KEY) {
+    const resend = getResendClient()
+    if (!resend) {
       return { success: false, error: "Email service not configured" }
     }
 

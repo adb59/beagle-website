@@ -16,37 +16,31 @@ export function Assessment() {
   const handleComplete = async (
     result: AssessmentResult,
     contactInfo: Record<string, string>
-  ) => {
-    try {
-      const response = await fetch("/api/assessment", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          ...contactInfo,
-          scores: result,
-          totalScore: result.totalScore,
-          maturityLevel: result.maturityLevel,
-          leadTier: result.leadTier,
-        }),
-      })
+  ): Promise<void> => {
+    const response = await fetch("/api/assessment", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        ...contactInfo,
+        scores: result,
+        totalScore: result.totalScore,
+        maturityLevel: result.maturityLevel,
+        leadTier: result.leadTier,
+      }),
+    })
 
-      if (!response.ok) {
-        throw new Error("Failed to submit assessment")
-      }
-
-      console.log("Assessment submitted successfully")
-      
-      setTimeout(() => {
-        const resultsElement = document.querySelector('[data-results]')
-        if (resultsElement) {
-          resultsElement.scrollIntoView({ behavior: "smooth" })
-        }
-      }, 100)
-    } catch (error) {
-      console.error("Error submitting assessment:", error)
+    if (!response.ok) {
+      throw new Error("Failed to submit assessment")
     }
+
+    setTimeout(() => {
+      const resultsElement = document.querySelector('[data-results]')
+      if (resultsElement) {
+        resultsElement.scrollIntoView({ behavior: "smooth" })
+      }
+    }, 100)
   }
 
   return (

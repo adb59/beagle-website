@@ -83,7 +83,7 @@ export function initGA(gaId: string) {
   // Initialize gtag
   window.dataLayer = window.dataLayer || []
   function gtag(...args: any[]) {
-    window.dataLayer.push(args)
+    window.dataLayer!.push(args)
   }
   window.gtag = gtag as any
 

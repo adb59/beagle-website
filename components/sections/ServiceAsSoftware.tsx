@@ -91,12 +91,12 @@ export function ServiceAsSoftware() {
                         key={itemIndex}
                         className="flex items-start gap-2 text-sm"
                       >
-                        {item.negative ? (
+                        {"negative" in item ? (
                           <X className="h-5 w-5 text-red-500 flex-shrink-0 mt-0.5" />
                         ) : (
                           <Check className="h-5 w-5 text-green-500 flex-shrink-0 mt-0.5" />
                         )}
-                        <span className={item.negative ? "text-gray-400" : ""}>
+                        <span className={"negative" in item ? "text-gray-400" : ""}>
                           {item.text}
                         </span>
                       </li>

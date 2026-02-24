@@ -7,7 +7,7 @@ export async function POST(request: NextRequest) {
     const body = await request.json()
 
     // Validate required fields
-    const requiredFields = ["firstName", "lastName", "email", "company", "role"]
+    const requiredFields = ["email"]
     for (const field of requiredFields) {
       if (!body[field]) {
         return NextResponse.json(
@@ -18,27 +18,32 @@ export async function POST(request: NextRequest) {
     }
 
     // Save to Supabase
-    const { data, error: supabaseError } = await supabase
-      .from("leads")
-      .insert({
-        first_name: body.firstName,
-        last_name: body.lastName,
-        email: body.email,
-        company: body.company,
-        role: body.role,
-        phone: body.phone || null,
-        scores: body.scores || {},
-        total_score: body.totalScore || 0,
-        maturity_level: body.maturityLevel || "ad_hoc",
-        lead_tier: body.leadTier || "nurture",
-        personalization_tags: body.scores?.personalizationTags || [],
-      })
-      .select()
-      .single()
+    let data: { id?: string } | null = null
+    if (supabase) {
+      const { data: insertData, error: supabaseError } = await supabase
+        .from("leads")
+        .insert({
+          first_name: body.firstName || "Visitor",
+          last_name: body.lastName || "-",
+          email: body.email,
+          company: body.company || "Not Provided",
+          role: body.role || "Not Provided",
+          phone: body.phone || null,
+          scores: body.scores || {},
+          total_score: body.totalScore || 0,
+          maturity_level: body.maturityLevel || "ad_hoc",
+          lead_tier: body.leadTier || "nurture",
+          personalization_tags: body.scores?.personalizationTags || [],
+        })
+        .select()
+        .single()
 
-    if (supabaseError) {
-      console.error("Supabase error:", supabaseError)
-      // Continue even if Supabase fails - we'll still trigger n8n
+      data = insertData
+      if (supabaseError) {
+        console.error("Supabase error:", supabaseError)
+      }
+    } else {
+      console.warn("Supabase not configured — skipping lead save")
     }
 
     // Send email with assessment results
