@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect, useRef } from "react"
+import { useEffect, useRef, useCallback } from "react"
 import { X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import {
@@ -27,6 +27,9 @@ interface CalendlyModalProps {
   calendlyUrl?: string
 }
 
+const CALENDLY_SCRIPT = "https://assets.calendly.com/assets/external/widget.js"
+const CALENDLY_CSS = "https://assets.calendly.com/assets/external/widget.css"
+
 export function CalendlyModal({
   isOpen,
   onClose,
@@ -38,38 +41,51 @@ export function CalendlyModal({
     process.env.NEXT_PUBLIC_CALENDLY_URL ||
     "https://calendly.com/beagleai/discovery"
 
+  const initWidget = useCallback(() => {
+    if (window.Calendly && containerRef.current) {
+      containerRef.current.innerHTML = ""
+      window.Calendly.initInlineWidget({
+        url,
+        parentElement: containerRef.current,
+      })
+    }
+  }, [url])
+
   useEffect(() => {
     if (!isOpen || typeof window === "undefined") return
 
-    const initWidget = () => {
-      if (window.Calendly && containerRef.current) {
-        containerRef.current.innerHTML = ""
-        window.Calendly.initInlineWidget({
-          url,
-          parentElement: containerRef.current,
-        })
-      }
-    }
-
-    const existingScript = document.querySelector(
-      'script[src="https://assets.calendly.com/assets/external/widget.js"]'
-    )
-
-    if (existingScript && window.Calendly) {
-      initWidget()
-    } else if (!existingScript) {
-      const script = document.createElement("script")
-      script.src = "https://assets.calendly.com/assets/external/widget.js"
-      script.async = true
-      script.onload = initWidget
-      document.head.appendChild(script)
-
+    if (!document.querySelector(`link[href="${CALENDLY_CSS}"]`)) {
       const link = document.createElement("link")
-      link.href = "https://assets.calendly.com/assets/external/widget.css"
+      link.href = CALENDLY_CSS
       link.rel = "stylesheet"
       document.head.appendChild(link)
     }
-  }, [isOpen, url])
+
+    if (window.Calendly) {
+      initWidget()
+      return
+    }
+
+    const existingScript = document.querySelector(
+      `script[src="${CALENDLY_SCRIPT}"]`
+    ) as HTMLScriptElement | null
+
+    if (existingScript) {
+      const poll = setInterval(() => {
+        if (window.Calendly) {
+          clearInterval(poll)
+          initWidget()
+        }
+      }, 100)
+      return () => clearInterval(poll)
+    }
+
+    const script = document.createElement("script")
+    script.src = CALENDLY_SCRIPT
+    script.async = true
+    script.onload = () => initWidget()
+    document.head.appendChild(script)
+  }, [isOpen, initWidget])
 
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
