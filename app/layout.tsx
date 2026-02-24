@@ -82,7 +82,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Organization",
               name: "Beagle AI Solutions",
-              url: "https://beagleaisolutions.com",
+              url: "https://beaglecorp.com",
               description:
                 "B2B AI automation consulting. We design, deploy, and orchestrate autonomous AI agents using a Service-as-a-Software model.",
               slogan: "Agents of transformation for your business",

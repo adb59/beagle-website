@@ -64,7 +64,7 @@ export async function sendAssessmentResultsEmail(
               </ol>
               
               <p style="margin-top: 30px;">
-                <a href="https://beagleaisolutions.com#calendly" style="display: inline-block; background-color: #4F7CFF; color: white; padding: 12px 24px; text-decoration: none; border-radius: 4px;">Book Your Free Strategy Call</a>
+                <a href="https://beaglecorp.com#calendly" style="display: inline-block; background-color: #4F7CFF; color: white; padding: 12px 24px; text-decoration: none; border-radius: 4px;">Book Your Free Strategy Call</a>
               </p>
               
               <p style="margin-top: 30px; font-size: 14px; color: #666;">

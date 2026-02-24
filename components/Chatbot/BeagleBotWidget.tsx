@@ -140,7 +140,7 @@ export function BeagleBotWidget() {
       console.error("Chatbot error:", error)
       setIsTyping(false)
       addBotMessage(
-        "Sorry, I'm having trouble connecting. Please try again or email us at hello@beagleaisolutions.com"
+        "Sorry, I'm having trouble connecting. Please try again or email us at info@beaglecorp.com"
       )
     }
   }

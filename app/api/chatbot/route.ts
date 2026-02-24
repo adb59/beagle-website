@@ -7,7 +7,7 @@ const genAI = process.env.GOOGLE_GENERATIVE_AI_API_KEY
   ? new GoogleGenerativeAI(process.env.GOOGLE_GENERATIVE_AI_API_KEY)
   : null
 
-const model = genAI?.getGenerativeModel({ model: "gemini-pro" })
+const model = genAI?.getGenerativeModel({ model: "gemini-2.0-flash" })
 
 // System prompt for BeagleBot
 const SYSTEM_PROMPT = `You are BeagleBot, an AI assistant for Beagle AI Solutions, a B2B AI automation consulting company.
@@ -293,7 +293,7 @@ export async function POST(request: NextRequest) {
     return NextResponse.json(
       {
         message:
-          "Sorry, I'm having trouble right now. Please try again or contact us at hello@beagleaisolutions.com",
+          "Sorry, I'm having trouble right now. Please try again or contact us at info@beaglecorp.com",
         quickReplies: [],
       },
       { status: 500 }
