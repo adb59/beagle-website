@@ -28,7 +28,7 @@ export async function sendAssessmentResultsEmail(
     const { error } = await resend.emails.send({
       from: "Beagle AI Solutions <info@beaglecorp.com>",
       to: data.email,
-      subject: `Your AI Maturity Score: ${data.totalScore} — Here's Your Personalized Guide`,
+      subject: `Your AI Maturity Score: ${data.totalScore} - Here's Your Personalized Guide`,
       html: `
         <!DOCTYPE html>
         <html>
@@ -138,7 +138,7 @@ export async function sendDiscoveryCallPrepEmail(
               <li>Strategic insights you can use regardless of whether you work with us</li>
             </ul>
             
-            <p>No preparation needed — just come ready to discuss your business!</p>
+            <p>No preparation needed, just come ready to discuss your business.</p>
             
             <p>See you soon,<br>The Beagle AI Solutions Team</p>
           </body>

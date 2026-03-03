@@ -11,7 +11,7 @@ import { faqs } from "@/lib/constants"
 
 export function FAQ() {
   return (
-    <section id="faq" className="section-padding bg-neutral-50">
+    <section id="faq" className="section-padding bg-gradient-to-b from-white to-neutral-100/50">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -57,6 +57,15 @@ export function FAQ() {
               </motion.div>
             ))}
           </Accordion>
+        </div>
+
+        <div className="text-center mt-10">
+          <a
+            href="/faq"
+            className="inline-flex items-center rounded-full border border-neutral-300 px-5 py-2 text-sm font-medium text-neutral-700 hover:border-brand-blue hover:text-brand-blue transition-colors"
+          >
+            Open Full FAQ Page
+          </a>
         </div>
 
         {/* FAQ Schema */}

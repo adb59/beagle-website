@@ -3,11 +3,36 @@
 import { motion } from "framer-motion"
 import { proofPoints } from "@/lib/constants"
 import { Card, CardContent } from "@/components/ui/card"
-import { Server } from "lucide-react"
+import Link from "next/link"
+import { ArrowUpRight, BookOpen, GitBranch, Package } from "lucide-react"
 
 export function Results() {
+  const resources = [
+    {
+      title: "PromptPerfect",
+      description: "Our open-source prompt optimization tool.",
+      href: "https://github.com/Beagle-AI-automation/promptperfect",
+      icon: Package,
+    },
+    {
+      title: "Engineering Blog",
+      description: "Build notes, experiments, and implementation guides.",
+      href: "/blog",
+      icon: BookOpen,
+    },
+    {
+      title: "Open n8n Workflows",
+      description: "Reusable workflows from our automation stack.",
+      href: "/workflows",
+      icon: GitBranch,
+    },
+  ]
+
   return (
-    <section id="results" className="py-20 bg-neutral-50">
+    <section
+      id="results"
+      className="py-20 bg-gradient-to-b from-neutral-100/50 via-white to-neutral-100/50"
+    >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -46,31 +71,42 @@ export function Results() {
           ))}
         </div>
 
-        {/* SynthPanel showcase */}
+        {/* Products and open resources */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.4, duration: 0.6 }}
-          className="max-w-3xl mx-auto"
+          className="max-w-5xl mx-auto"
         >
-          <Card className="bg-neutral-950 text-white border-neutral-800">
-            <CardContent className="p-8">
-              <h3 className="text-xl font-semibold mb-4 flex items-center gap-3">
-                <Server className="h-6 w-6 text-brand-blue" />
-                We Run What We Preach
-              </h3>
-              <p className="text-neutral-400 mb-4 leading-relaxed">
-                SynthPanel is our internal AI operations platform — the same
-                technology foundation we build for clients. It orchestrates
-                100+ automations across our business in real-time.
-              </p>
-              <p className="text-brand-blue font-semibold">
-                When you work with Beagle, you're getting technology
-                battle-tested on ourselves first.
-              </p>
-            </CardContent>
-          </Card>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {resources.map((resource) => {
+              const Icon = resource.icon
+              return (
+                <Link
+                  key={resource.title}
+                  href={resource.href}
+                  target={resource.href.startsWith("http") ? "_blank" : undefined}
+                  rel={resource.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                >
+                  <Card className="h-full border-neutral-200 hover:border-brand-blue/30 hover:shadow-lg transition-all duration-300 bg-white">
+                    <CardContent className="p-6">
+                      <div className="flex items-center justify-between mb-4">
+                        <Icon className="h-6 w-6 text-brand-blue" />
+                        <ArrowUpRight className="h-4 w-4 text-neutral-500" />
+                      </div>
+                      <h3 className="text-lg font-semibold text-neutral-900 mb-2">
+                        {resource.title}
+                      </h3>
+                      <p className="text-sm text-neutral-600 leading-relaxed">
+                        {resource.description}
+                      </p>
+                    </CardContent>
+                  </Card>
+                </Link>
+              )
+            })}
+          </div>
         </motion.div>
       </div>
     </section>

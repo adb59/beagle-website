@@ -12,7 +12,7 @@ export const services = [
     icon: "Phone",
     title: "AI Voice Agents",
     description:
-      "Deploy AI agents that answer calls, qualify leads, book appointments, and provide support — sounding natural, not robotic. Can make outbound calls autonomously.",
+      "Deploy AI agents that answer calls, qualify leads, book appointments, and provide support while sounding natural, not robotic. They can also make outbound calls autonomously.",
     outcome: "24/7 coverage, never miss a lead",
     example: "60% of inbound calls handled without humans",
     badge: "Unique Capability",
@@ -29,7 +29,7 @@ export const services = [
     icon: "TrendingUp",
     title: "AI Analytics & Decision Support",
     description:
-      "Custom AI models for predictions, forecasting, risk scoring, and anomaly detection — integrated into your dashboards.",
+      "Custom AI models for predictions, forecasting, risk scoring, and anomaly detection integrated into your dashboards.",
     outcome: "Data-driven decisions, proactive actions",
     example: "Forecast accuracy improved 35%",
   },
@@ -59,7 +59,7 @@ export const painSolutions = [
       "You know AI could help, but don't have data scientists or ML engineers on staff.",
     solution: "We act as your AI team",
     solutionDetail:
-      "From strategy to deployment to support — you get enterprise AI without hiring a department.",
+      "From strategy to deployment to support, you get enterprise AI without hiring a department.",
     metric: "0 in-house AI expertise required",
   },
   {
@@ -76,7 +76,7 @@ export const painSolutions = [
     solution: "ROI-first, always",
     solutionDetail:
       "Every project targets specific KPIs. We provide projections upfront and measure results after.",
-    metric: "We use these systems ourselves — proof, not promises",
+    metric: "We use these systems ourselves, proof and results",
   },
   {
     pain: "We're worried about data security",
@@ -93,7 +93,7 @@ export const painSolutions = [
       "When the phone rings after hours, it goes to voicemail. Leads go cold.",
     solution: "AI voice agents answer 24/7",
     solutionDetail:
-      "Our voice agents answer calls, qualify leads, book appointments, and sound natural — not robotic.",
+      "Our voice agents answer calls, qualify leads, book appointments, and sound natural, not robotic.",
     metric: "70% of queries resolved without human intervention",
   },
 ]
@@ -105,20 +105,20 @@ export const differentiators = [
     title: "AI-Powered, Lean Team",
     description:
       "2 human experts + AI bots = fast & affordable results. We operate at a fraction of typical team size by automating everything possible. You get enterprise-grade solutions without paying for consultancy overhead.",
-    proof: "We run 100+ internal automations via SynthPanel",
+    proof: "We run 100+ internal automations with our own products",
   },
   {
     emoji: "🚀",
     title: "Service-as-a-Software Approach",
     description:
-      "Standardized frameworks, pre-built modules, proven playbooks. We deliver services with the repeatability and scalability of a software product — faster deployment, consistent quality.",
+      "Standardized frameworks, pre-built modules, and proven playbooks. We deliver services with the repeatability and scalability of a software product for faster deployment and consistent quality.",
     proof: "Same architecture powers all our client systems",
   },
   {
     emoji: "🎛️",
     title: "Own Tech Stack (No Black Boxes)",
     description:
-      "All solutions run on an open, self-hosted stack — n8n, open-source AI models, Supabase. Full data privacy, easy integration with your CRM/ERP, no vendor lock-in.",
+      "All solutions run on an open, self-hosted stack including n8n, open-source AI models, and Supabase. You get full data privacy, easy integration with your CRM/ERP, and no vendor lock-in.",
     proof: "You own the code, the data, everything",
   },
   {
@@ -132,7 +132,7 @@ export const differentiators = [
     emoji: "💡",
     title: "ROI & Transparency Focus",
     description:
-      "Every project targets specific KPIs — conversion lift, cost reduction, time saved. We provide ROI projections upfront and measure results after. No vague promises.",
+      "Every project targets specific KPIs such as conversion lift, cost reduction, and time saved. We provide ROI projections upfront and measure results after. No vague promises.",
     proof: "We run our own business on these systems first",
   },
 ]
@@ -144,7 +144,7 @@ export const processSteps = [
     title: "Discovery Call",
     duration: "30 min, free",
     description:
-      "We discuss your challenges, review your AI Readiness Score, and identify 2-3 high-impact opportunities. No sales pitch — just strategic insights you can use regardless.",
+      "We discuss your challenges, review your AI Readiness Score, and identify 2-3 high-impact opportunities. No sales pitch, just strategic insights you can use either way.",
     outcome: "Leave with: Clear understanding of your AI potential",
   },
   {
@@ -168,7 +168,7 @@ export const processSteps = [
     title: "Optimize & Evolve",
     duration: "Ongoing",
     description:
-      "We monitor performance, gather feedback, and continuously improve. Your system evolves as your business grows — that's the 'evolvable product' philosophy in action.",
+      "We monitor performance, gather feedback, and continuously improve. Your system evolves as your business grows, which is the evolvable product philosophy in action.",
     outcome: "Leave with: AI that keeps getting better",
   },
 ]
@@ -177,8 +177,8 @@ export const processSteps = [
 export const proofPoints = [
   {
     stat: "100+",
-    label: "Internal automations running on SynthPanel",
-    subtext: "We use our own tools",
+    label: "Internal automations running on our stack",
+    subtext: "Built with our own products",
   },
   {
     stat: "40-60%",
@@ -207,17 +207,17 @@ export const faqs = [
   {
     question: "Do I need technical expertise or a data science team?",
     answer:
-      "No. We act as your AI team. We handle everything from strategy to implementation to ongoing support. We'll involve your IT team for access and permissions, but you don't need in-house AI experts — that's exactly why we exist.",
+      "No. We act as your AI team. We handle everything from strategy to implementation to ongoing support. We involve your IT team for access and permissions, but you do not need in-house AI experts.",
   },
   {
     question: "How is Beagle different from other AI consultants?",
     answer:
-      "Most consultants give you a report and leave. Most software vendors give you a tool and say 'figure it out.' We do neither. Every Beagle engagement delivers working software that we build, deploy, and support. It's Service-as-a-Software — you get expert strategy AND a running system you own.",
+      "Most consultants give you a report and leave. Most software vendors give you a tool and say 'figure it out.' We do neither. Every Beagle engagement delivers working software that we build, deploy, and support. You get expert strategy and a running system you own.",
   },
   {
     question: "What does 'evolvable product' mean?",
     answer:
-      "Everything we build is designed to grow with you. The architecture is modular — adding voice agents, new integrations, or expanded automations doesn't require starting over. Your Month 1 system is a foundation that evolves into your Year 3 system.",
+      "Everything we build is designed to grow with you. The architecture is modular, so adding voice agents, new integrations, or expanded automations does not require starting over. Your Month 1 system becomes the foundation for your Year 3 system.",
   },
   {
     question: "Is my data safe?",
@@ -227,7 +227,7 @@ export const faqs = [
   {
     question: "How quickly can I see results?",
     answer:
-      "Most clients have working AI systems within 2-6 weeks of starting. We prioritize quick wins — you'll often see value in the first week of deployment, with compounding benefits over time.",
+      "Most clients have working AI systems within 2-6 weeks of starting. We prioritize quick wins, so you often see value in the first week of deployment with compounding benefits over time.",
   },
   {
     question: "What's included in the free AI Implementation Guide?",
@@ -299,28 +299,28 @@ export const assessmentConfig: AssessmentDomain[] = [
         text: "What percentage of your sales/marketing process is automated or AI-assisted?",
         options: [
           {
-            label: "0% — everything is manual",
+            label: "0% - everything is manual",
             value: "0",
             score: 0,
             tags: ["high_opportunity"],
           },
           {
-            label: "1-25% — basic email automation",
+            label: "1-25% - basic email automation",
             value: "25",
             score: 5,
           },
           {
-            label: "26-50% — some lead scoring/nurturing",
+            label: "26-50% - some lead scoring/nurturing",
             value: "50",
             score: 10,
           },
           {
-            label: "51-75% — significant automation",
+            label: "51-75% - significant automation",
             value: "75",
             score: 15,
           },
           {
-            label: "76-100% — AI handles most tasks",
+            label: "76-100% - AI handles most tasks",
             value: "100",
             score: 20,
           },
@@ -468,7 +468,7 @@ export const qualifyingQuestions = [
     text: "When are you looking to implement AI solutions?",
     options: [
       {
-        label: "Immediately — we have an urgent need",
+        label: "Immediately, we have an urgent need",
         value: "immediate",
         intent: "hot",
       },
@@ -543,7 +543,7 @@ export const chatbotConfig = {
   avatar: "/images/beaglebot-avatar.png",
   greeting: {
     message:
-      "👋 Hi! I'm BeagleBot — an AI assistant (and a sample of what we build). Curious about AI automation? I can help answer questions or point you to the right resources.",
+      "👋 Hi! I'm BeagleBot, an AI assistant and a sample of what we build. Curious about AI automation? I can help answer questions or point you to the right resources.",
     quickReplies: [
       "What does Beagle do?",
       "I want to assess my AI readiness",
@@ -585,13 +585,13 @@ export const bantFlow = {
       type: "BANT_Timeline",
       message: "When are you looking to implement a solution?",
       quickReplies: [
-        "ASAP — we have an urgent need",
+        "ASAP, we have an urgent need",
         "Within the next quarter",
         "Within 6 months",
         "Just exploring for now",
       ],
       scoring: {
-        "ASAP — we have an urgent need": { urgency: "high", score: 30 },
+        "ASAP, we have an urgent need": { urgency: "high", score: 30 },
         "Within the next quarter": { urgency: "medium", score: 20 },
         "Within 6 months": { urgency: "low", score: 10 },
         "Just exploring for now": { urgency: "none", score: 5 },
@@ -617,7 +617,7 @@ export const bantFlow = {
       id: "budget",
       type: "BANT_Budget",
       message:
-        "Do you have a budget range in mind? (No worries if not exact — even a ballpark helps)",
+        "Do you have a budget range in mind? (No worries if it is not exact, even a ballpark helps)",
       quickReplies: ["Under $10k", "$10k - $50k", "$50k+", "Not sure yet"],
       scoring: {
         "Under $10k": { budget: "low", score: 10 },
@@ -644,7 +644,7 @@ export const bantFlow = {
     cold: {
       threshold: 0,
       message:
-        "No worries — sounds like you're in exploration mode. I can send you an AI opportunity guide and our newsletter so you can learn at your own pace. What's your email?",
+        "No worries, it sounds like you are in exploration mode. I can send you an AI opportunity guide and our newsletter so you can learn at your own pace. What's your email?",
       action: "collect_email_for_newsletter",
     },
   },

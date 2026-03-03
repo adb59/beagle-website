@@ -15,7 +15,7 @@ const iconMap = {
 
 export function Differentiators() {
   return (
-    <section className="py-20 bg-neutral-50">
+    <section className="py-20 bg-gradient-to-b from-neutral-100/50 to-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

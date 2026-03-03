@@ -21,11 +21,7 @@ export function Header() {
 
   return (
     <header 
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled 
-          ? "bg-white/95 backdrop-blur-md shadow-sm border-b border-neutral-100" 
-          : "bg-black/40 backdrop-blur-sm border-b border-white/10"
-      }`}
+      className="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/95 backdrop-blur-md shadow-sm border-b border-neutral-100"
     >
       <nav className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
@@ -36,31 +32,31 @@ export function Header() {
               alt="Beagle AI Solutions"
               width={150}
               height={40}
-              className={`h-8 w-auto transition-all duration-300 ${scrolled ? "" : "brightness-0 invert"}`}
+              className="h-8 w-auto transition-all duration-300"
             />
           </Link>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
-            <Navigation scrolled={scrolled} />
+            <Navigation scrolled />
             <Button
               asChild
               className="bg-brand-blue hover:bg-brand-blue/90 text-white font-medium px-6 rounded-full"
             >
-              <Link href="#contact">Book a Call</Link>
+              <Link href="/#contact">Book a Call</Link>
             </Button>
           </div>
 
           {/* Mobile menu button */}
           <button
-            className={`md:hidden p-2 rounded-lg transition-colors ${scrolled ? "hover:bg-neutral-100" : "hover:bg-white/10"}`}
+            className="md:hidden p-2 rounded-lg transition-colors hover:bg-neutral-100"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle menu"
           >
             {mobileMenuOpen ? (
-              <X className={`h-6 w-6 ${scrolled ? "text-neutral-900" : "text-white"}`} />
+              <X className="h-6 w-6 text-neutral-900" />
             ) : (
-              <Menu className={`h-6 w-6 ${scrolled ? "text-neutral-900" : "text-white"}`} />
+              <Menu className="h-6 w-6 text-neutral-900" />
             )}
           </button>
         </div>
@@ -74,7 +70,7 @@ export function Header() {
                 asChild
                 className="w-full bg-brand-blue hover:bg-brand-blue/90 text-white rounded-full"
               >
-                <Link href="#contact" onClick={() => setMobileMenuOpen(false)}>
+                <Link href="/#contact" onClick={() => setMobileMenuOpen(false)}>
                   Book a Call
                 </Link>
               </Button>

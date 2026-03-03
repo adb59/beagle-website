@@ -16,7 +16,7 @@ Company Overview:
 - Beagle AI Solutions helps businesses automate operations with AI agents, voice AI, and workflow automation
 - Service-as-a-Software model: We deliver working software, not just reports
 - 2 founders + AI bots = enterprise-grade solutions without overhead
-- We use our own tools (SynthPanel runs 100+ internal automations)
+- We use our own products and internal tools (running 100+ automations)
 
 Key Services:
 1. Intelligent Workflow Automation (n8n, custom integrations)
@@ -52,7 +52,7 @@ We help businesses automate their operations with AI. Think:
 • Voice AI that answers your phone
 • Workflow automation that eliminates manual work
 
-The unique thing? Every engagement delivers working software you own — not just recommendations.
+The unique thing? Every engagement delivers working software you own, not just recommendations.
 
 Want to see if we can help your specific situation?
   `,
@@ -66,21 +66,21 @@ Want to chat about your specific needs?
   "how long does implementation take": `
 Most clients have working AI systems within 2-6 weeks of starting.
 
-We prioritize quick wins — you'll often see value in the first week, with compounding benefits over time.
+We prioritize quick wins, and you will often see value in the first week with compounding benefits over time.
 
 Our "evolvable product" approach means Month 1 is just the foundation. The system grows with you.
   `,
   "do i need technical expertise": `
 Nope! We act as your AI team. We handle everything from strategy to deployment to ongoing support.
 
-We'll involve your IT team for access and permissions, but you don't need in-house AI experts — that's exactly why we exist.
+We'll involve your IT team for access and permissions, but you don't need in-house AI experts, that's exactly why we exist.
   `,
   "how is beagle different": `
 Three main ways:
 
 1. **Service-as-a-Software**: You get working systems, not reports. We build, deploy, and support.
 
-2. **We use our own tools**: SynthPanel (our internal AI platform) runs 100+ automations for us. We prove our methods on ourselves first.
+2. **We use our own tools**: Our internal platforms run 100+ automations for us. We prove our methods on ourselves first.
 
 3. **Lean team, big results**: 2 founders + AI bots = enterprise-grade solutions without the overhead.
 

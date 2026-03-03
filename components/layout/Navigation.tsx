@@ -3,10 +3,10 @@
 import Link from "next/link"
 
 const navLinks = [
-  { href: "#services", label: "Services" },
-  { href: "#how-it-works", label: "How It Works" },
-  { href: "#results", label: "Results" },
-  { href: "#faq", label: "FAQ" },
+  { href: "/#services", label: "Services" },
+  { href: "/#how-it-works", label: "How It Works" },
+  { href: "/#results", label: "Results" },
+  { href: "/faq", label: "FAQ" },
 ]
 
 interface NavigationProps {

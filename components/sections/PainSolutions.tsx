@@ -7,7 +7,7 @@ import { XCircle, CheckCircle } from "lucide-react"
 
 export function PainSolutions() {
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 bg-gradient-to-b from-white to-neutral-100/50">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -20,7 +20,7 @@ export function PainSolutions() {
             Your Challenges. Our Solutions.
           </h2>
           <p className="text-gray-500 text-lg">
-            Every pain point below is one we've solved — often for ourselves
+            Every pain point below is one we've solved, often for ourselves
             first.
           </p>
         </motion.div>
