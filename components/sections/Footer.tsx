@@ -3,16 +3,18 @@ import { Mail, Calendar, Linkedin, Twitter } from "lucide-react"
 
 const footerLinks = {
   solutions: [
-    { href: "#services", label: "AI Agents" },
-    { href: "#services", label: "Voice AI" },
-    { href: "#services", label: "Workflow Automation" },
-    { href: "#services", label: "Custom AI Products" },
+    { href: "/#services", label: "AI Agents" },
+    { href: "/#services", label: "Voice AI" },
+    { href: "/#services", label: "Workflow Automation" },
+    { href: "/#services", label: "Custom AI Products" },
   ],
   company: [
-    { href: "#how-it-works", label: "How It Works" },
-    { href: "#results", label: "Results" },
-    { href: "#faq", label: "FAQ" },
-    { href: "#assessment", label: "AI Assessment" },
+    { href: "/#how-it-works", label: "How It Works" },
+    { href: "/#results", label: "Results" },
+    { href: "/faq", label: "FAQ" },
+    { href: "/blog", label: "Blog" },
+    { href: "/workflows", label: "Open Workflows" },
+    { href: "/#assessment", label: "AI Assessment" },
   ],
 }
 

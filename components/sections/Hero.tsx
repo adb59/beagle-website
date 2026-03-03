@@ -81,8 +81,8 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-lg md:text-xl text-neutral-400 text-center max-w-2xl mx-auto mb-12 leading-relaxed"
           >
-            We build AI agents, voice assistants, and workflow automation 
-            that handle your operations — so you can focus on growth.
+            We build AI agents, voice assistants, and workflow automation
+            that handle your operations, so you can focus on growth.
           </motion.p>
 
           {/* CTAs */}
@@ -135,7 +135,7 @@ export function Hero() {
             ))}
           </motion.div>
 
-          {/* Social proof */}
+          {/* Product proof */}
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -143,12 +143,12 @@ export function Hero() {
             className="mt-16 pt-8 border-t border-white/10"
           >
             <p className="text-center text-neutral-500 text-sm mb-4">
-              Trusted by forward-thinking companies
+              Built and tested through our own products
             </p>
             <div className="flex justify-center items-center gap-8 opacity-50">
-              <span className="text-white/60 font-semibold">SynthPanel</span>
+              <span className="text-white/60 font-semibold">PromptPerfect</span>
+              <span className="text-white/60 font-semibold">Open n8n Workflows</span>
               <span className="text-white/60 font-semibold">100+ Automations</span>
-              <span className="text-white/60 font-semibold">24/7 AI Operations</span>
             </div>
           </motion.div>
         </div>

@@ -23,7 +23,7 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
 
 export function Services() {
   return (
-    <section id="services" className="section-padding bg-white">
+    <section id="services" className="section-padding bg-gradient-to-b from-neutral-100/50 to-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -39,7 +39,7 @@ export function Services() {
             What We Build
           </h2>
           <p className="section-subtitle mx-auto">
-            Production-ready AI systems that handle real work — 
+            Production-ready AI systems that handle real work,
             many running our own business right now.
           </p>
         </motion.div>

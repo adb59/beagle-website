@@ -6,7 +6,7 @@ import { ArrowRight } from "lucide-react"
 
 export function HowItWorks() {
   return (
-    <section id="how-it-works" className="section-padding bg-white">
+    <section id="how-it-works" className="section-padding bg-gradient-to-b from-neutral-100/50 to-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

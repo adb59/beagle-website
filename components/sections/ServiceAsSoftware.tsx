@@ -38,7 +38,7 @@ const comparisonData = [
 
 export function ServiceAsSoftware() {
   return (
-    <section className="py-20 bg-neutral-950 text-white">
+    <section className="py-20 bg-gradient-to-b from-neutral-950 to-neutral-900 text-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -54,7 +54,7 @@ export function ServiceAsSoftware() {
           </h2>
           <p className="text-xl text-gray-400 text-center max-w-2xl mx-auto">
             Traditional consultants give you a report and leave. Traditional
-            software requires you to figure it out. We do both — and neither.
+            software requires you to figure it out. We do both, and neither.
           </p>
         </motion.div>
 
@@ -71,14 +71,14 @@ export function ServiceAsSoftware() {
                 className={cn(
                   "h-full",
                   column.highlighted &&
-                    "border-brand-blue border-2 bg-gray-900"
+                    "border-brand-blue border-2 bg-neutral-900 shadow-[0_0_30px_rgba(69,82,255,0.15)]"
                 )}
               >
                 <CardHeader>
                   <CardTitle
                     className={cn(
                       "text-center",
-                      column.highlighted && "text-brand-blue"
+                      column.highlighted && "text-white"
                     )}
                   >
                     {column.title}
@@ -117,7 +117,7 @@ export function ServiceAsSoftware() {
         >
           <span className="text-brand-blue font-semibold">
             "You get the strategic thinking of consultants with the tangible
-            output of a product team — at a fraction of the cost."
+            output of a product team, at a fraction of the cost."
           </span>
         </motion.p>
       </div>
